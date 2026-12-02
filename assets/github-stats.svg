@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub Statistics">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#080d20"/><stop offset="100%" stop-color="#151238"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#a78bfa"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="493" height="193" rx="14" fill="url(#bg)" stroke="#334155"/>
+<text x="25" y="36" fill="#22d3ee" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">GitHub Statistics</text>
+<text x="25" y="57" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="10">Public, non-fork repositories</text>
+<text x="25" y="95" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">5</text><text x="25" y="114" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="12">Public repositories</text><text x="260" y="95" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">0</text><text x="260" y="114" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="12">Total stars</text><text x="25" y="155" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">0</text><text x="25" y="174" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="12">Total forks</text><text x="260" y="155" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">3</text><text x="260" y="174" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="12">Followers</text>
+</svg>

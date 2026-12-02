@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="235" viewBox="0 0 495 235" role="img" aria-label="Most Used Languages">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#080d20"/><stop offset="100%" stop-color="#151238"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#a78bfa"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="493" height="233" rx="14" fill="url(#bg)" stroke="#334155"/>
+<text x="25" y="36" fill="#22d3ee" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">Most Used Languages</text>
+<text x="25" y="57" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="10">Based on code bytes in public, non-fork repositories</text>
+<rect x="25" y="72" width="445" height="10" rx="5" fill="#263247"/><rect x="25.00" y="72" width="214.59" height="10" fill="#22d3ee"/><rect x="239.59" y="72" width="115.39" height="10" fill="#a78bfa"/><rect x="354.97" y="72" width="100.07" height="10" fill="#60a5fa"/><rect x="455.05" y="72" width="14.95" height="10" fill="#34d399"/><circle cx="30" cy="108" r="4" fill="#22d3ee"/><text x="42" y="112" fill="#e2e8f0" font-family="Segoe UI,Arial,sans-serif" font-size="12">HTML</text><text x="230" y="112" text-anchor="end" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="12">48.2%</text><circle cx="260" cy="108" r="4" fill="#a78bfa"/><text x="272" y="112" fill="#e2e8f0" font-family="Segoe UI,Arial,sans-serif" font-size="12">CSS</text><text x="460" y="112" text-anchor="end" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="12">25.9%</text><circle cx="30" cy="137" r="4" fill="#60a5fa"/><text x="42" y="141" fill="#e2e8f0" font-family="Segoe UI,Arial,sans-serif" font-size="12">JavaScript</text><text x="230" y="141" text-anchor="end" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="12">22.5%</text><circle cx="260" cy="137" r="4" fill="#34d399"/><text x="272" y="141" fill="#e2e8f0" font-family="Segoe UI,Arial,sans-serif" font-size="12">Python</text><text x="460" y="141" text-anchor="end" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="12">3.4%</text>
+</svg>
