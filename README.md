@@ -1,122 +1,122 @@
 <div align="center">
 
-# Surya Y
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:111B3D,100:6D28D9&height=220&section=header&text=SURYA%20Y&fontSize=58&fontColor=EAFBFF&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20%7C%20WEB%20DEVELOPER&descAlignY=60&descSize=17" width="100%" alt="Surya Y futuristic neon header" />
 
-### Information Technology Student · Full Stack & Web Developer
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=22D3EE&center=true&vCenter=true&width=680&lines=Hello%2C+I'm+Surya+Y+%F0%9F%91%8B;Information+Technology+Student;Building+Web+Experiences;Exploring+Full+Stack+Development;Turning+Ideas+Into+Projects" alt="Animated typing introduction" />
 
 <p>
-  <a href="https://surya538.github.io/my-portfolio/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/y-surya">LinkedIn</a> ·
-  <a href="https://github.com/Surya538">GitHub</a>
+  <a href="https://surya538.github.io/my-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/y-surya"><img src="https://img.shields.io/badge/LINKEDIN-0EA5E9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Surya538"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1400&color=2563EB&center=true&vCenter=true&width=620&lines=Building+useful+web+experiences;Exploring+full+stack+development;Learning+by+building+real+projects" alt="Animated introduction" />
+<img src="https://komarev.com/ghpvc/?username=Surya538&style=flat-square&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
 ---
 
-## About
+## <img src="https://img.shields.io/badge/01-ABOUT%20ME-7C3AED?style=flat-square" alt="01 About me" />
 
-I'm an Information Technology student at **PPG Institute of Technology** (2023–2027), interested in building responsive websites, dynamic applications, and data-driven solutions.
+I'm **Surya Y**, an Information Technology student at **PPG Institute of Technology** (2023–2027), focused on web development, full stack technologies, and data-driven applications.
 
-- Focus areas: Web Development, Full Stack Development, and Data Analytics
-- Enjoy turning ideas into practical, user-friendly applications
-- Currently gaining industry exposure through internships and hands-on projects
-- Value teamwork, leadership, communication, and continuous learning
+- Building responsive websites and dynamic application experiences.
+- Interested in frontend, backend, and practical problem-solving.
+- Learning through hands-on projects, workshops, and internships.
+- Bring teamwork, leadership, communication, and critical thinking to collaborative work.
 
-## Technical Skills
-
-| Area | Technologies |
-|---|---|
-| Web | HTML5, CSS3, JavaScript, Bootstrap |
-| Programming | Python, C++ |
-| App Development | Flutter, Dart |
-| Backend & APIs | Node.js, Express, REST APIs |
-| Data & Visualization | Pandas, NumPy, Streamlit, Plotly, Matplotlib, Seaborn |
-| Tools & Platforms | Firebase, Git, GitHub, VS Code |
+## <img src="https://img.shields.io/badge/02-TECH%20STACK-06B6D4?style=flat-square" alt="02 Tech stack" />
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,python,cpp,flutter,dart,firebase,react,nodejs,express,git,github,vscode&perline=8" alt="Technology icons" />
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,python,cpp,flutter,dart,firebase,react,nodejs,express,mysql,git,github,vscode&perline=8" alt="Technology stack icons" />
 
 </div>
 
-## Selected Projects
+| Domain | Skills |
+|---|---|
+| Frontend | HTML5, CSS3, JavaScript, Bootstrap |
+| Programming | Python (Basic), C++ (Basic) |
+| App Development | Flutter, Dart |
+| Backend | Node.js, Express, REST APIs |
+| Data Analytics | Pandas, NumPy, Streamlit, Plotly, Matplotlib, Seaborn |
+| Tools & Services | Firebase, Git, GitHub, VS Code |
 
-### Real Time SOS Application
-Emergency-support application concept for Android and iOS, focused on fast access to safety features.
+## <img src="https://img.shields.io/badge/03-FEATURED%20PROJECTS-7C3AED?style=flat-square" alt="03 Featured projects" />
 
-- Worked with GPS tracking, Firebase integration, and push notifications.
-- Focused on responsive UI and accessible user experience.
+### <img src="https://img.shields.io/badge/01-SAFETY%20TECH-0E7490?style=flat-square" alt="Safety technology" /> Real Time SOS Application
+
+An emergency-support application for Android and iOS, designed around quick access to safety assistance.
+
+- GPS tracking and emergency support features.
+- Firebase integration and push notifications.
+- Responsive UI with a focus on usability.
 - **Technologies:** Python, Flutter, APIs, Database.
 
-### Food Order Platform Development
-Built an analytics platform for a React and Node.js food delivery application.
+### <img src="https://img.shields.io/badge/02-DATA%20ANALYTICS-6D28D9?style=flat-square" alt="Data analytics" /> Food Order Platform Development
+
+An analytics platform for a React and Node.js food delivery application.
 
 - Analyzed **11,370+ transactions** across **24 partner restaurants**.
-- Implemented Menu Engineering Matrix classification and RFM customer segmentation.
-- Explored cohort retention and delivery SLA diagnostics.
-- Created an interactive **7-tab Streamlit BI dashboard**.
+- Menu Engineering Matrix classification and RFM customer segmentation.
+- Cohort retention modeling and delivery SLA diagnostics.
+- Interactive **7-tab Streamlit BI dashboard**.
 - **Technologies:** Python, Pandas, NumPy, Plotly, Streamlit, Matplotlib, Seaborn, Node.js, Express, REST APIs, CSV/JSON.
 
-### Sai Infrastructure — Corporate Website
-Designed and developed a responsive website for a construction company.
+### <img src="https://img.shields.io/badge/03-WEB%20DEVELOPMENT-0891B2?style=flat-square" alt="Web development" /> Sai Infrastructure — Corporate Website
 
-- Created interactive sliders and service showcases.
-- Added testimonials, a contact form, and Google Maps integration.
-- Optimized the interface for mobile devices.
+A responsive corporate website created for a construction company.
+
+- Interactive sliders and service showcases.
+- Testimonials, contact form, and Google Maps integration.
+- Mobile-friendly user interface.
 - **Technologies:** HTML5, CSS3, Bootstrap, JavaScript, Swiper.js.
 
 <div align="center">
 
-<a href="https://surya538.github.io/sai-infrastructure"><strong>View Sai Infrastructure Website →</strong></a>
+<a href="https://surya538.github.io/sai-infrastructure"><img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View live Sai Infrastructure website" /></a>
 
 </div>
 
-## Achievements
+## <img src="https://img.shields.io/badge/04-ACHIEVEMENTS-F59E0B?style=flat-square" alt="04 Achievements" />
 
-- **1st Prize** — Web Coder, intercollege event at Info Institute of Technology.
-- **2nd Prize** — Techno-Creatron hackathon, college event.
-- **Participant** — Smart India Hackathon (SIH).
+- 🥇 **1st Prize** — Web Coder, intercollege event at Info Institute of Technology.
+- 🥈 **2nd Prize** — Techno-Creatron hackathon, college event.
+- 🇮🇳 **Participant** — Smart India Hackathon (SIH).
 
-## Internship Experience
+## <img src="https://img.shields.io/badge/05-INTERNSHIP%20EXPERIENCE-06B6D4?style=flat-square" alt="05 Internship experience" />
 
-| Organization | Experience |
+| Organization | Status |
 |---|---|
-| App Innovation Technology Pvt. Ltd. | Internship completed |
-| Livewire Solution Technology | Internship completed |
-| Cognifyz Technology | Internship completed — online |
-| Dazzle Tech Solution | Internship completed |
-| iFlower Technologies | Ongoing internship (as listed in my resume) |
+| App Innovation Technology Pvt. Ltd. | Completed |
+| Livewire Solution Technology | Completed |
+| Cognifyz Technology | Completed — Online |
+| Dazzle Tech Solution | Completed |
+| iFlower Technologies | Ongoing (as stated in my resume) |
 
-## Learning & Certifications
-
-- Workshops and webinars covering Python, Full Stack Development, Cybersecurity, Java, and SQL.
-- Value-added course in website creation using HTML, CSS, and JavaScript.
-
-## Education
+## <img src="https://img.shields.io/badge/06-LEARNING%20%26%20EDUCATION-7C3AED?style=flat-square" alt="06 Learning and education" />
 
 **Bachelor of Information Technology**  
 PPG Institute of Technology · 2023–2027
 
-## Beyond Code
+**Workshops & learning:** Python, Full Stack Development, Cybersecurity, Java, and SQL.
 
-**Soft skills:** Teamwork · Leadership · Communication · Critical Thinking
+**Value-added course:** Website creation using HTML, CSS, and JavaScript.
 
+**Soft skills:** Teamwork · Leadership · Communication · Critical Thinking  
 **Languages:** Tamil · English
 
 ---
 
-## GitHub Overview
+## <img src="https://img.shields.io/badge/07-GITHUB%20ANALYTICS-06B6D4?style=flat-square" alt="07 GitHub analytics" />
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Surya538&show_icons=true&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=475569&bg_color=FFFFFF" alt="GitHub profile statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Surya538&show_icons=true&hide_border=true&bg_color=050816&title_color=22D3EE&icon_color=A78BFA&text_color=CBD5E1&ring_color=7C3AED" alt="GitHub statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Surya538&layout=compact&hide_border=true&title_color=2563EB&text_color=475569&bg_color=FFFFFF" alt="Most used languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Surya538&layout=compact&hide_border=true&bg_color=050816&title_color=22D3EE&text_color=CBD5E1" alt="Most used languages" />
 
-<img src="https://streak-stats.demolab.com?user=Surya538&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&sideLabels=475569&dates=64748B&background=FFFFFF" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Surya538&hide_border=true&background=050816&ring=7C3AED&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
 
 </div>
 
@@ -124,12 +124,11 @@ PPG Institute of Technology · 2023–2027
 
 <div align="center">
 
-### Let's connect and build something meaningful.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1600&color=22D3EE&center=true&vCenter=true&width=620&lines=Thanks+for+visiting+my+profile!;Let's+create+something+impactful.;Keep+Learning.+Keep+Building.+%E2%9C%A8" alt="Animated closing message" />
 
-<a href="https://www.linkedin.com/in/y-surya"><img src="https://img.shields.io/badge/LinkedIn-Profile-2563EB?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://surya538.github.io/my-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-334155?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/Surya538"><img src="https://img.shields.io/badge/GitHub-Follow-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/y-surya"><img src="https://img.shields.io/badge/CONNECT%20ON-LINKEDIN-0EA5E9?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="https://surya538.github.io/my-portfolio/"><img src="https://img.shields.io/badge/EXPLORE-MY%20PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore portfolio" /></a>
 
-<sub>Thanks for visiting my profile.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:111B3D,100:6D28D9&height=110&section=footer" width="100%" alt="Neon footer" />
 
 </div>
